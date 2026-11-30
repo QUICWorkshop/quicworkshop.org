@@ -44,4 +44,4 @@ opportunity to gain insight into this community.
 
 _See also_: our [code of conduct](/conduct)
 
-[workshop2027]: /workshop2027/
+[workshop2027]: /2027/
