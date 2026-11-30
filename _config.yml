@@ -6,3 +6,5 @@ url: https://quicworkshop.org
 theme: minima
 header_pages:
   - conduct.md
+exclude:
+  - lychee.toml
