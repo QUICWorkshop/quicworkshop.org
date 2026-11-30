@@ -1,0 +1,5 @@
+config:
+  MD025:
+    front_matter_title: ""
+globs:
+  - "**/*.md"
