@@ -12,9 +12,9 @@ determine what qualifies as harassment.
 Sexual language and imagery is not appropriate in Workshop talks or discussions,
 or in related events or online fora.
 
-Attendees violating these rules may expelled from the Workshop at the discretion
-of the program committee. If you experience or witness a violation, please
-contact any member of the program committee.
+Attendees violating these rules may be expelled from the Workshop at the
+discretion of the program committee. If you experience or witness a violation,
+please contact any member of the program committee.
 
 We ask that attendees assume good faith in all discussions, and that while
 ideas should be held to close scrutiny, they should be clearly separated from

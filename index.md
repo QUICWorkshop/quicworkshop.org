@@ -26,8 +26,6 @@ Group](https://quicwg.org).
 The [2027 QUIC Workshop][workshop2027] will be held in Berlin, Germany.
 {:.banner}
 
-Past HTTP Workshops include:
-
 ## Who Should Come
 
 We anticipate most major QUIC implementations being represented, including
