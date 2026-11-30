@@ -1,0 +1,8 @@
+title: The QUIC Workshop
+description: >-
+  An occasional gathering of QUIC experts and other interested parties to
+  discuss the QUIC protocol and related technologies.
+url: https://quicworkshop.org
+theme: minima
+header_pages:
+  - conduct.md
