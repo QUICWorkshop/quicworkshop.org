@@ -18,7 +18,7 @@ to drive most of the agenda. Our goals are to:
 
 Note that it is **not** a decision-making body; see the [QUIC Working Group](https://quicwg.org).
 
-The [2027 QUIC Workshop](https://github.com/QUICWorkshop/workshop2027?tab=readme-ov-file#2027-http-workshop) will be held in TBD.
+The [2027 QUIC Workshop](https://github.com/QUICWorkshop/workshop2027?tab=readme-ov-file#2027-quic-workshop) will be held in Berlin, Germany.
 {:.banner}
 
 Past HTTP Workshops include:
