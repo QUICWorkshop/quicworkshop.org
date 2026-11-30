@@ -5,6 +5,8 @@ description: >-
 url: https://quicworkshop.org
 theme: minima
 header_pages:
+  - workshop2027.html
   - conduct.md
 exclude:
   - lychee.toml
+  - workshop2027/README.md
