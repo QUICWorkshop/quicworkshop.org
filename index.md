@@ -42,4 +42,4 @@ opportunity to gain insight into this community.
 
 _See also_: our [code of conduct](/conduct)
 
-[workshop2027]: https://github.com/QUICWorkshop/workshop2027?tab=readme-ov-file#2027-quic-workshop
+[workshop2027]: /2027/

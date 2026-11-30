@@ -1,1 +1,4 @@
 exclude_path = ["_layouts"]
+
+# Checked out from QUICWorkshop/workshop2027 at build time.
+exclude = ["/2027(/|$)"]

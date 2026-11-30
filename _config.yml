@@ -5,6 +5,16 @@ description: >-
 url: https://quicworkshop.org
 theme: minima
 header_pages:
+  - 2027/README.md
   - conduct.md
 exclude:
   - lychee.toml
+defaults:
+  - scope:
+      path: "2027"
+    values:
+      layout: default
+optional_front_matter:
+  remove_originals: true
+readme_index:
+  remove_originals: true
